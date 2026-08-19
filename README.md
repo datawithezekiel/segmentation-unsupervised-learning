@@ -1,65 +1,47 @@
-# Synclair International Customer Segmentation
+# Customer Segmentation with Unsupervised Learning
 
-# Project Overview
-This project focuses on developing a customer segmentation model for Synclair International, a leading electronics retail chain specializing in mobile phones, tablets, laptops, and related accessories. Established in 2022, Synclair International has rapidly grown to become one of the country's largest mobile device retailers, offering products from prominent brands such as Samsung, Apple, Nokia, and Huawei.
-The primary objective is to analyze customer spending behavior and demographic information to create meaningful customer segments. These insights will enable Synclair International to implement personalized marketing campaigns, optimize product recommendations, and develop targeted pricing strategies.
-Business Context
-As a prominent electronics retailer in Nigeria with numerous outlets nationwide, Synclair International seeks to enhance customer experience and boost sales through data-driven marketing. The company is known for its comprehensive after-sales support, including repairs, maintenance services, and trade-in options for old devices.
-By understanding different customer segments, Synclair International can:
+K-means clustering used to segment retail customers by income and spending behaviour, framed as a case study for **Synclair International**, a fictional electronics retailer, so the analysis reads like a real business engagement.
 
-Develop targeted marketing strategies for specific customer groups
-Personalize product recommendations based on segment preferences
-Optimize inventory management across outlets
-Design loyalty programs tailored to different customer segments
-Improve overall customer satisfaction and retention
+## Project Overview
 
-The methodology includes:
+The goal is to group customers into meaningful segments using demographic and spending data, so a retailer can run targeted marketing campaigns, personalize product recommendations, and design segment-specific pricing and loyalty programs instead of a one-size-fits-all approach.
 
-Data Preprocessing:
+## Methodology
 
-Cleaning and preparing the data for analysis
-Handling missing values (if any)
-Feature scaling to normalize the data
+1. **Data cleaning & preprocessing** — fix mislabeled columns, encode categorical fields, scale features.
+2. **Exploratory data analysis** — univariate and bivariate analysis of age, income, and spending score.
+3. **Clustering** — K-means, with the elbow method (WCSS) used to select the optimal number of clusters (**k = 5**), validated with a silhouette score.
+4. **Interpretation** — profile each cluster (e.g. high income/high spend, high income/low spend) into actionable customer personas.
+5. **Business recommendations** — translate each segment into a targeted marketing or retention strategy.
 
+## Tech Stack
 
-Exploratory Data Analysis (EDA):
+- Python
+- pandas, NumPy
+- scikit-learn (`KMeans`, `LabelEncoder`, `MinMaxScaler`, `silhouette_score`)
+- Matplotlib, Seaborn
 
-Understanding the distribution of customers across different demographics
-Analyzing relationships between variables
-Identifying initial patterns in customer behavior
+## Repository Structure
 
+```
+.
+├── Customer Segmentation Project.ipynb   # Full analysis: EDA → clustering → interpretation
+└── README.md
+```
 
-Customer Segmentation:
+## Getting Started
 
-Implementing clustering algorithms (e.g., K-Means, Hierarchical Clustering)
-Determining the optimal number of clusters
-Interpreting and profiling the resulting segments
+The notebook expects a `Customers.csv` file (the classic Mall Customer dataset: `CustomerID`, `Gender`, `Age`, `Annual Income (k$)`, `Spending Score`) in the same folder. **That file isn't included in this repo** — add it before running, e.g. from [Kaggle's Mall Customer Segmentation dataset](https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python), or point the `pd.read_csv(...)` call to your own copy.
 
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn scipy
+jupyter notebook "Customer Segmentation Project.ipynb"
+```
 
-Visualization:
+## Results
 
-Creating visual representations of the customer segments
-Developing dashboards to communicate findings
+Five customer segments were identified based on income and spending score, ranging from high-income/high-spend ("premium" customers, ideal for loyalty programs) to high-income/low-spend customers who may be under-engaged and worth targeted re-activation campaigns. Full cluster-by-cluster interpretation and the elbow/silhouette diagnostics are in the notebook.
 
+## Author
 
-Business Recommendations:
-
-Translating analytical insights into actionable marketing strategies
-Proposing segment-specific approaches for maximizing customer engagement and sales
-
-
-
-Implementation
-The project is implemented using Python and various data science libraries:
-
-Pandas and NumPy for data manipulation
-Matplotlib and Seaborn for data visualization
-Scikit-learn for implementing machine learning algorithms
-
-Results and Business Impact
-The segmentation model reveals distinct customer groups based on their spending behavior and demographic characteristics. 
-Each segment represents a unique combination of age, income, and spending patterns, allowing Synclair International to tailor their marketing efforts accordingly.
-The implementation of segment-specific strategies is expected to result in:
-
-
-
+**Ezekiel Ebuetse** — [GitHub](https://github.com/datawithezekiel) · [LinkedIn](https://linkedin.com/in/ezekiel-ebuetse) · [Portfolio](https://ezekielebuetse.com)
