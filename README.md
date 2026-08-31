@@ -2,6 +2,14 @@
 
 K-means clustering used to segment retail customers by income and spending behaviour, framed as a case study for **Synclair International**, a fictional electronics retailer, so the analysis reads like a real business engagement.
 
+![Customer Segments — K-Means Clustering](customer_segments.png)
+
+## Key Findings
+
+- **5 distinct customer segments** identified from income x spending behaviour, using K-means with the optimal cluster count (k = 5) selected via the elbow method.
+- Clustering quality validated with a **silhouette score of 0.36**.
+- Segments range from **high-income/high-spend "premium" customers** (prime targets for loyalty programs) to **high-income/low-spend customers** who may be under-engaged and worth a targeted re-activation campaign.
+
 ## Project Overview
 
 The goal is to group customers into meaningful segments using demographic and spending data, so a retailer can run targeted marketing campaigns, personalize product recommendations, and design segment-specific pricing and loyalty programs instead of a one-size-fits-all approach.
@@ -25,7 +33,8 @@ The goal is to group customers into meaningful segments using demographic and sp
 
 ```
 .
-├── Customer Segmentation Project.ipynb   # Full analysis: EDA → clustering → interpretation
+├── Customer Segmentation Project.ipynb # Full analysis: EDA → clustering → interpretation
+├── customer_segments.png               # Cluster visualization used in this README
 └── README.md
 ```
 
