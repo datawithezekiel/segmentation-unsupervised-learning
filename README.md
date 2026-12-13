@@ -53,4 +53,4 @@ Five customer segments were identified based on income and spending score, rangi
 
 ## Author
 
-**Ezekiel Ebuetse** — [GitHub](https://github.com/datawithezekiel) · [LinkedIn](https://linkedin.com/in/ezekiel-ebuetse) · [Portfolio](https://ezekielebuetse.com)
+**Ezekiel Ebuetse**, Data Scientist — [GitHub](https://github.com/datawithezekiel) · [LinkedIn](https://linkedin.com/in/ezekiel-ebuetse) · [Portfolio](https://ezekielebuetse.com)
